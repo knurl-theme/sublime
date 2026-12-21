@@ -101,7 +101,7 @@
 			<key>name</key>
 			<string>Operators</string>
 			<key>scope</key>
-			<string>keyword.operator, storage.type.function.arrow</string>
+			<string>keyword.operator, storage.type.function.arrow, keyword.declaration.function.arrow</string>
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
@@ -136,7 +136,7 @@
 			<key>name</key>
 			<string>Properties</string>
 			<key>scope</key>
-			<string>variable.other.property, variable.other.object.property, variable.object.property, meta.object-literal.key, variable.other.member, support.variable.property, support.type.property-name, support.type.vendored.property-name, variable.css, entity.name.variable.field</string>
+			<string>variable.other.property, variable.other.object.property, variable.object.property, meta.object-literal.key, variable.other.member, support.variable.property, support.type.property-name, support.type.vendored.property-name, variable.css, entity.name.variable.field, meta.property.object, meta.interface meta.block variable.other.readwrite, meta.class meta.block variable.other.readwrite, meta.mapping.key</string>
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
@@ -217,7 +217,7 @@
 			<key>name</key>
 			<string>Named constants and enum members</string>
 			<key>scope</key>
-			<string>constant.other, support.constant, variable.other.enummember</string>
+			<string>constant.other, support.constant, variable.other.enummember, variable.other.constant, meta.enum meta.block variable.other.readwrite, entity.name.constant</string>
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
@@ -241,7 +241,7 @@
 			<key>name</key>
 			<string>Interfaces and inherited classes</string>
 			<key>scope</key>
-			<string>entity.name.type.interface, entity.other.inherited-class, entity.name.type.trait</string>
+			<string>entity.name.type.interface, entity.other.inherited-class, entity.name.type.trait, entity.name.interface, entity.name.trait</string>
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
@@ -254,7 +254,7 @@
 			<key>name</key>
 			<string>Built-in types, enums and aliases</string>
 			<key>scope</key>
-			<string>support.type, support.type.primitive, support.type.builtin, entity.name.type.enum, entity.name.type.primitive, entity.name.type.numeric, storage.type.numeric.go, storage.type.string.go, storage.type.built-in</string>
+			<string>support.type, support.type.primitive, support.type.builtin, entity.name.type.enum, entity.name.type.primitive, entity.name.type.numeric, storage.type.numeric.go, storage.type.string.go, storage.type.built-in, entity.name.enum</string>
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
@@ -265,7 +265,7 @@
 			<key>name</key>
 			<string>Type parameters</string>
 			<key>scope</key>
-			<string>entity.name.type.parameter, meta.type.parameters entity.name.type, entity.name.type.lifetime, punctuation.definition.lifetime</string>
+			<string>entity.name.type.parameter, meta.type.parameters entity.name.type, entity.name.type.lifetime, punctuation.definition.lifetime, variable.parameter.type</string>
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
@@ -348,7 +348,7 @@
 			<key>name</key>
 			<string>Structs</string>
 			<key>scope</key>
-			<string>entity.name.type.struct</string>
+			<string>entity.name.type.struct, entity.name.struct, entity.name.union</string>
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>

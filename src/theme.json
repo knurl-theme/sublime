@@ -46,7 +46,7 @@
 		},
 		{
 			"name": "Operators",
-			"scope": "keyword.operator, storage.type.function.arrow",
+			"scope": "keyword.operator, storage.type.function.arrow, keyword.declaration.function.arrow",
 			"settings": {
 				"foreground": "{text}"
 			}
@@ -68,7 +68,7 @@
 		},
 		{
 			"name": "Properties",
-			"scope": "variable.other.property, variable.other.object.property, variable.object.property, meta.object-literal.key, variable.other.member, support.variable.property, support.type.property-name, support.type.vendored.property-name, variable.css, entity.name.variable.field",
+			"scope": "variable.other.property, variable.other.object.property, variable.object.property, meta.object-literal.key, variable.other.member, support.variable.property, support.type.property-name, support.type.vendored.property-name, variable.css, entity.name.variable.field, meta.property.object, meta.interface meta.block variable.other.readwrite, meta.class meta.block variable.other.readwrite, meta.mapping.key",
 			"settings": {
 				"foreground": "{member}"
 			}
@@ -119,7 +119,7 @@
 		},
 		{
 			"name": "Named constants and enum members",
-			"scope": "constant.other, support.constant, variable.other.enummember",
+			"scope": "constant.other, support.constant, variable.other.enummember, variable.other.constant, meta.enum meta.block variable.other.readwrite, entity.name.constant",
 			"settings": {
 				"foreground": "{number}",
 				"fontStyle": "italic"
@@ -134,7 +134,7 @@
 		},
 		{
 			"name": "Interfaces and inherited classes",
-			"scope": "entity.name.type.interface, entity.other.inherited-class, entity.name.type.trait",
+			"scope": "entity.name.type.interface, entity.other.inherited-class, entity.name.type.trait, entity.name.interface, entity.name.trait",
 			"settings": {
 				"foreground": "{type}",
 				"fontStyle": "italic"
@@ -142,14 +142,14 @@
 		},
 		{
 			"name": "Built-in types, enums and aliases",
-			"scope": "support.type, support.type.primitive, support.type.builtin, entity.name.type.enum, entity.name.type.primitive, entity.name.type.numeric, storage.type.numeric.go, storage.type.string.go, storage.type.built-in",
+			"scope": "support.type, support.type.primitive, support.type.builtin, entity.name.type.enum, entity.name.type.primitive, entity.name.type.numeric, storage.type.numeric.go, storage.type.string.go, storage.type.built-in, entity.name.enum",
 			"settings": {
 				"foreground": "{type-soft}"
 			}
 		},
 		{
 			"name": "Type parameters",
-			"scope": "entity.name.type.parameter, meta.type.parameters entity.name.type, entity.name.type.lifetime, punctuation.definition.lifetime",
+			"scope": "entity.name.type.parameter, meta.type.parameters entity.name.type, entity.name.type.lifetime, punctuation.definition.lifetime, variable.parameter.type",
 			"settings": {
 				"foreground": "{meta}",
 				"fontStyle": "italic"
@@ -201,7 +201,7 @@
 		},
 		{
 			"name": "Structs",
-			"scope": "entity.name.type.struct",
+			"scope": "entity.name.type.struct, entity.name.struct, entity.name.union",
 			"settings": {
 				"foreground": "{type}"
 			}
