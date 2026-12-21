@@ -1,0 +1,28 @@
+{
+	"light": {
+		"editor": "gray-100",
+		"active": "gray-91",
+		"heading": "gray-23",
+		"text": "gray-32",
+		"quiet": "gray-48",
+		"faint": "gray-50",
+		"gutter": "gray-56",
+		"guide": "gray-91",
+		"guide-active": "gray-77",
+		"shadow": "#00000014",
+		"selection": "selected"
+	},
+	"dark": {
+		"editor": "gray-20",
+		"active": "gray-32",
+		"heading": "gray-97",
+		"text": "gray-87",
+		"quiet": "gray-77",
+		"faint": "gray-71",
+		"gutter": "gray-65",
+		"guide": "gray-28",
+		"guide-active": "gray-48",
+		"shadow": "#00000066",
+		"selection": "mark"
+	}
+}
