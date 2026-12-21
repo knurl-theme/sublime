@@ -1,0 +1,89 @@
+# Knurl for delta. Include this file from ~/.gitconfig and choose a feature; see README.md.
+
+[delta "knurl-poster-light"]
+    syntax-theme = Knurl Poster Light
+    light = true
+    plus-style = syntax "#deece0"
+    plus-emph-style = syntax "#b9d6bc"
+    minus-style = syntax "#f8dee1"
+    minus-emph-style = syntax "#f0b9be"
+    line-numbers-plus-style = "#15761f"
+    line-numbers-minus-style = "#cd1526"
+    line-numbers-zero-style = "#747474"
+
+[delta "knurl-poster-dark"]
+    syntax-theme = Knurl Poster Dark
+    dark = true
+    plus-style = syntax "#2a362a"
+    plus-emph-style = syntax "#344f35"
+    minus-style = syntax "#3f2828"
+    minus-emph-style = syntax "#633231"
+    line-numbers-plus-style = "#64bd65"
+    line-numbers-minus-style = "#ff5c59"
+    line-numbers-zero-style = "#8f8f8f"
+
+[delta "knurl-brass-light"]
+    syntax-theme = Knurl Brass Light
+    light = true
+    plus-style = syntax "#deece0"
+    plus-emph-style = syntax "#b9d6bc"
+    minus-style = syntax "#f8dee1"
+    minus-emph-style = syntax "#f0b9be"
+    line-numbers-plus-style = "#15761f"
+    line-numbers-minus-style = "#cd1526"
+    line-numbers-zero-style = "#747474"
+
+[delta "knurl-brass-dark"]
+    syntax-theme = Knurl Brass Dark
+    dark = true
+    plus-style = syntax "#2a362a"
+    plus-emph-style = syntax "#344f35"
+    minus-style = syntax "#3f2828"
+    minus-emph-style = syntax "#633231"
+    line-numbers-plus-style = "#64bd65"
+    line-numbers-minus-style = "#ff5c59"
+    line-numbers-zero-style = "#8f8f8f"
+
+[delta "knurl-enamel-light"]
+    syntax-theme = Knurl Enamel Light
+    light = true
+    plus-style = syntax "#deece0"
+    plus-emph-style = syntax "#b9d6bc"
+    minus-style = syntax "#f8dee1"
+    minus-emph-style = syntax "#f0b9be"
+    line-numbers-plus-style = "#15761f"
+    line-numbers-minus-style = "#cd1526"
+    line-numbers-zero-style = "#747474"
+
+[delta "knurl-enamel-dark"]
+    syntax-theme = Knurl Enamel Dark
+    dark = true
+    plus-style = syntax "#2a362a"
+    plus-emph-style = syntax "#344f35"
+    minus-style = syntax "#3f2828"
+    minus-emph-style = syntax "#633231"
+    line-numbers-plus-style = "#64bd65"
+    line-numbers-minus-style = "#ff5c59"
+    line-numbers-zero-style = "#8f8f8f"
+
+[delta "knurl-patina-light"]
+    syntax-theme = Knurl Patina Light
+    light = true
+    plus-style = syntax "#deece0"
+    plus-emph-style = syntax "#b9d6bc"
+    minus-style = syntax "#f8dee1"
+    minus-emph-style = syntax "#f0b9be"
+    line-numbers-plus-style = "#15761f"
+    line-numbers-minus-style = "#cd1526"
+    line-numbers-zero-style = "#747474"
+
+[delta "knurl-patina-dark"]
+    syntax-theme = Knurl Patina Dark
+    dark = true
+    plus-style = syntax "#2a362a"
+    plus-emph-style = syntax "#344f35"
+    minus-style = syntax "#3f2828"
+    minus-emph-style = syntax "#633231"
+    line-numbers-plus-style = "#64bd65"
+    line-numbers-minus-style = "#ff5c59"
+    line-numbers-zero-style = "#8f8f8f"

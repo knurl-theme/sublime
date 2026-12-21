@@ -6,3 +6,6 @@
 /docs export-ignore
 /palette.json export-ignore
 /src export-ignore
+# bat and delta read these from the release; Sublime Text uses color-schemes/ instead.
+/themes export-ignore
+/delta export-ignore
