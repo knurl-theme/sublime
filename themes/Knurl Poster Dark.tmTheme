@@ -186,7 +186,7 @@
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#5eb663</string>
+				<string>#6ba4fd</string>
 			</dict>
 		</dict>
 		<dict>
@@ -197,7 +197,7 @@
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#5eb663</string>
+				<string>#6ba4fd</string>
 				<key>fontStyle</key>
 				<string>italic</string>
 			</dict>
@@ -269,7 +269,7 @@
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#b991f3</string>
+				<string>#5eb663</string>
 				<key>fontStyle</key>
 				<string>italic</string>
 			</dict>
@@ -293,7 +293,7 @@
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#6ba4fd</string>
+				<string>#b991f3</string>
 			</dict>
 		</dict>
 		<dict>
@@ -304,7 +304,7 @@
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#b6d2ff</string>
+				<string>#dcc7ff</string>
 			</dict>
 		</dict>
 		<dict>
@@ -326,7 +326,7 @@
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#6ba4fd</string>
+				<string>#b991f3</string>
 				<key>fontStyle</key>
 				<string>italic</string>
 			</dict>
@@ -363,7 +363,7 @@
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#b991f3</string>
+				<string>#5eb663</string>
 			</dict>
 		</dict>
 		<dict>
@@ -374,7 +374,7 @@
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#dcc7ff</string>
+				<string>#aaddaa</string>
 			</dict>
 		</dict>
 		<dict>
@@ -455,7 +455,7 @@
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#5eb663</string>
+				<string>#6ba4fd</string>
 			</dict>
 		</dict>
 		<dict>
