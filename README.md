@@ -32,12 +32,22 @@ Then choose one for light and one for dark in `$(bat --config-dir)/config`:
 
 ## delta
 
-delta reads bat's themes, so install them for bat first. Then choose one in `~/.gitconfig`:
+delta reads bat's themes, so install them for bat first. Then download Knurl's delta settings, which also color added and removed lines from the palette:
+
+```sh
+mkdir -p ~/.config/delta && curl -fsSL -o ~/.config/delta/knurl.gitconfig https://github.com/knurl-theme/sublime/releases/latest/download/knurl.gitconfig
+```
+
+Include them in `~/.gitconfig` and choose a theme:
 
 ```ini
+[include]
+    path = ~/.config/delta/knurl.gitconfig
 [delta]
-    syntax-theme = Knurl Poster Dark
+    features = knurl-poster-dark
 ```
+
+Each theme is a feature named like `knurl-brass-light`.
 
 ## Themes
 
@@ -45,7 +55,7 @@ Poster, Brass, Enamel and Patina. Each theme's main color is used for keywords, 
 
 ## Develop
 
-Edit the files in `src` and run `python3 build.py`. The colors come from the [Knurl palette](https://github.com/knurl-theme/palette), so change them there. GitHub rebuilds the themes from the palette and publishes the release.
+Edit the files in `src` and run `python3 build.py`. It writes the Sublime Text color schemes to `color-schemes`, the same themes as `.tmTheme` files for bat and delta to `themes`, and delta's settings to `delta`. The colors come from the [Knurl palette](https://github.com/knurl-theme/palette), so change them there. GitHub rebuilds the themes from the palette and publishes the release.
 
 ## License
 

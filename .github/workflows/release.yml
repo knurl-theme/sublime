@@ -14,6 +14,6 @@ jobs:
   theme:
     uses: knurl-theme/palette/.github/workflows/theme.yml@main
     with:
-      published: "themes README.md LICENSE"
+      published: "themes color-schemes delta README.md LICENSE"
       package: tar -czf knurl.tar.gz -C themes .
-      assets: knurl.tar.gz
+      assets: knurl.tar.gz delta/knurl.gitconfig

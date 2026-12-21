@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Fill src/theme.json with each accent from palette.json, and write the TextMate themes."""
+"""Fill src/theme.json with each accent from palette.json, and write the themes.
+
+- color-schemes/: native .sublime-color-scheme files, which Package Control installs for Sublime Text
+- themes/: the same themes as .tmTheme, for bat and delta (left out of the Sublime package, so it lists each theme once)
+- delta/knurl.gitconfig: a delta feature per theme, with diff colors from the palette
+"""
 import json
 import plistlib
 import re
@@ -52,12 +57,50 @@ def variants():
             yield f"Knurl {accent.title()} {mode.title()}", accent, mode, colors
 
 
+def mix(color, page, share):
+    """Color laid over the page at share percent, as an opaque hex."""
+    rgb, page = blend(color, [0, 0, 0]), blend(page, [0, 0, 0])
+    return "#" + "".join(f"{round((c * share + p * (100 - share)) / 100 * 255):02x}" for c, p in zip(rgb, page))
+
+
+def snake(key):
+    return re.sub(r"[A-Z]", lambda match: "_" + match[0].lower(), key)
+
+
+def native(name, mode, theme):
+    """The theme as a .sublime-color-scheme: snake_case globals and flat rules."""
+    rules = [{"name": rule["name"], "scope": rule["scope"]} | {snake(k): v for k, v in rule["settings"].items()} for rule in theme["rules"]]
+    return {"name": name, "author": "campfireshuffle", "globals": {snake(k): v for k, v in theme["settings"].items()}, "rules": rules}
+
+
+def delta(name, mode, colors):
+    """A delta feature: bat's theme for syntax, and the palette's green and red behind added and removed lines."""
+    page = colors["editor"]
+    feature = name.lower().replace(" ", "-")
+    added, removed = (mix(colors["green"], page, share) for share in (14, 30)), (mix(colors["red"], page, share) for share in (14, 30))
+    (plus, plus_emph), (minus, minus_emph) = added, removed
+    return (
+        f'[delta "{feature}"]\n'
+        f"    syntax-theme = {name}\n"
+        f"    {mode} = true\n"
+        f'    plus-style = syntax "{plus}"\n'
+        f'    plus-emph-style = syntax "{plus_emph}"\n'
+        f'    minus-style = syntax "{minus}"\n'
+        f'    minus-emph-style = syntax "{minus_emph}"\n'
+        f'    line-numbers-plus-style = "{colors["green"]}"\n'
+        f'    line-numbers-minus-style = "{colors["red"]}"\n'
+        f'    line-numbers-zero-style = "{colors["gutter"]}"\n'
+    )
+
+
 def fill(template, colors):
     return re.sub(r"\{([a-z0-9-]+)\}", lambda match: colors[match[1]], template)
 
 
 template = (ROOT / "src/theme.json").read_text()
-(ROOT / "themes").mkdir(exist_ok=True)
+for folder in "themes", "color-schemes", "delta":
+    (ROOT / folder).mkdir(exist_ok=True)
+features = []
 for name, _, mode, colors in variants():
     theme = json.loads(fill(template, colors))
     look = theme["settings"]
@@ -79,4 +122,10 @@ for name, _, mode, colors in variants():
         "settings": [{"settings": look}, *theme["rules"]],
     }
     (ROOT / "themes" / f"{name}.tmTheme").write_bytes(plistlib.dumps(plist, sort_keys=False))
+    (ROOT / "color-schemes" / f"{name}.sublime-color-scheme").write_text(json.dumps(native(name, mode, theme), indent="\t") + "\n")
+    for share in 14, 30:  # added and removed lines must keep their code readable
+        for signal in "green", "red":
+            check(f"{name}: text on {signal} at {share}%", look["foreground"], mix(colors[signal], page, share), 4.5)
+    features.append(delta(name, mode, colors))
     print(name)
+(ROOT / "delta/knurl.gitconfig").write_text("# Knurl for delta. Include this file from ~/.gitconfig and choose a feature; see README.md.\n\n" + "\n".join(features))

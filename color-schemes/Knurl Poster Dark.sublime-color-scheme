@@ -1,0 +1,236 @@
+{
+	"name": "Knurl Poster Dark",
+	"author": "campfireshuffle",
+	"globals": {
+		"background": "#202020",
+		"foreground": "#d4d4d4",
+		"caret": "#fb803b",
+		"invisibles": "#666666",
+		"line_highlight": "#3d3d3d66",
+		"selection": "#492e23",
+		"inactive_selection": "#492e2380",
+		"find_highlight": "#4f3d09",
+		"find_highlight_foreground": "#f5f5f5",
+		"gutter": "#202020",
+		"gutter_foreground": "#8f8f8f",
+		"guide": "#333333",
+		"active_guide": "#666666",
+		"stack_guide": "#333333",
+		"brackets_foreground": "#ff8f79",
+		"brackets_options": "underline",
+		"bracket_contents_foreground": "#ff8f79",
+		"bracket_contents_options": "underline",
+		"tags_foreground": "#ff8f79",
+		"tags_options": "underline",
+		"highlight": "#ff8f79",
+		"shadow": "#00000066",
+		"line_diff_added": "#64bd65",
+		"line_diff_modified": "#6eacff",
+		"line_diff_deleted": "#ff5c59",
+		"misspelling": "#ff5c59",
+		"accent": "#ca5000"
+	},
+	"rules": [
+		{
+			"name": "Comments",
+			"scope": "comment, punctuation.definition.comment",
+			"foreground": "#a1a1a1",
+			"font_style": "italic"
+		},
+		{
+			"name": "Punctuation",
+			"scope": "punctuation, meta.brace",
+			"foreground": "#d4d4d4"
+		},
+		{
+			"name": "Operators",
+			"scope": "keyword.operator, storage.type.function.arrow, keyword.declaration.function.arrow",
+			"foreground": "#d4d4d4"
+		},
+		{
+			"name": "Variables",
+			"scope": "variable, variable.other.readwrite, variable.other.object, string.unquoted.yaml, string.unquoted.plain.out.yaml",
+			"foreground": "#d4d4d4"
+		},
+		{
+			"name": "Parameters",
+			"scope": "variable.parameter, entity.name.variable.parameter",
+			"foreground": "#d4d4d4",
+			"font_style": "italic"
+		},
+		{
+			"name": "Properties",
+			"scope": "variable.other.property, variable.other.object.property, variable.object.property, meta.object-literal.key, variable.other.member, support.variable.property, support.type.property-name, support.type.vendored.property-name, variable.css, entity.name.variable.field, meta.property.object, meta.interface meta.block variable.other.readwrite, meta.class meta.block variable.other.readwrite, meta.mapping.key",
+			"foreground": "#06baa6"
+		},
+		{
+			"name": "Namespaces and built-in objects",
+			"scope": "entity.name.namespace, entity.name.module, entity.name.package, entity.name.type.module, entity.name.type.namespace, entity.name.scope-resolution, support.variable, support.constant.math, support.constant.json",
+			"foreground": "#89e0d1"
+		},
+		{
+			"name": "Keywords",
+			"scope": "keyword, storage, keyword.operator.new, keyword.operator.expression, keyword.operator.logical.python, keyword.operator.word, punctuation.definition.template-expression, punctuation.section.embedded, entity.name.tag, meta.preprocessor, keyword.control.directive",
+			"foreground": "#ff8f79"
+		},
+		{
+			"name": "Modifiers, this and self",
+			"scope": "storage.modifier, variable.language",
+			"foreground": "#ff8f79",
+			"font_style": "italic"
+		},
+		{
+			"name": "Strings",
+			"scope": "string, punctuation.definition.string, support.constant.property-value.css",
+			"foreground": "#6ba4fd"
+		},
+		{
+			"name": "Regular expressions",
+			"scope": "string.regexp, string.regexp keyword, string.regexp constant, string.regexp punctuation, punctuation.definition.string.begin.regexp, constant.other.character-class",
+			"foreground": "#6ba4fd",
+			"font_style": "italic"
+		},
+		{
+			"name": "Numbers and language constants",
+			"scope": "constant.numeric, constant.language, constant.character.escape, constant.character.entity, constant.character.format, constant.other.placeholder, keyword.other.unit, constant.other.color, punctuation.definition.constant.css",
+			"foreground": "#ed81b3"
+		},
+		{
+			"name": "Named constants and enum members",
+			"scope": "constant.other, support.constant, variable.other.enummember, variable.other.constant, meta.enum meta.block variable.other.readwrite, entity.name.constant",
+			"foreground": "#ed81b3",
+			"font_style": "italic"
+		},
+		{
+			"name": "Classes",
+			"scope": "entity.name.type, entity.name.class, support.class, storage.type.java, storage.type.cs, entity.other.attribute-name.class.css, entity.other.attribute-name.id.css",
+			"foreground": "#cf9b10"
+		},
+		{
+			"name": "Interfaces and inherited classes",
+			"scope": "entity.name.type.interface, entity.other.inherited-class, entity.name.type.trait, entity.name.interface, entity.name.trait",
+			"foreground": "#cf9b10",
+			"font_style": "italic"
+		},
+		{
+			"name": "Built-in types, enums and aliases",
+			"scope": "support.type, support.type.primitive, support.type.builtin, entity.name.type.enum, entity.name.type.primitive, entity.name.type.numeric, storage.type.numeric.go, storage.type.string.go, storage.type.built-in, entity.name.enum",
+			"foreground": "#eccd8f"
+		},
+		{
+			"name": "Type parameters",
+			"scope": "entity.name.type.parameter, meta.type.parameters entity.name.type, entity.name.type.lifetime, punctuation.definition.lifetime, variable.parameter.type",
+			"foreground": "#5eb663",
+			"font_style": "italic"
+		},
+		{
+			"name": "Properties in styles and data",
+			"scope": "support.type.property-name, support.type.vendored.property-name, support.type.property-name.json, support.type.property-name.toml, variable.other.key.toml, entity.name.tag.yaml",
+			"foreground": "#06baa6"
+		},
+		{
+			"name": "Functions",
+			"scope": "entity.name.function, support.function, variable.function",
+			"foreground": "#b991f3"
+		},
+		{
+			"name": "Methods",
+			"scope": "entity.name.function.member, meta.method-call entity.name.function, meta.function-call.object entity.name.function, entity.name.function.method, support.function.any-method",
+			"foreground": "#dcc7ff"
+		},
+		{
+			"name": "Where functions and classes are defined",
+			"scope": "meta.definition.function entity.name.function, meta.definition.method entity.name.function, meta.function.python entity.name.function.python, meta.class.python entity.name.type.class.python, meta.class entity.name.type.class, meta.interface entity.name.type.interface",
+			"font_style": "bold"
+		},
+		{
+			"name": "Macros",
+			"scope": "entity.name.function.macro, entity.name.function.preprocessor",
+			"foreground": "#b991f3",
+			"font_style": "italic"
+		},
+		{
+			"name": "Type aliases",
+			"scope": "entity.name.type.alias",
+			"foreground": "#eccd8f",
+			"font_style": "italic"
+		},
+		{
+			"name": "Structs",
+			"scope": "entity.name.type.struct, entity.name.struct, entity.name.union",
+			"foreground": "#cf9b10"
+		},
+		{
+			"name": "Decorators and attributes",
+			"scope": "entity.name.function.decorator, meta.decorator entity.name.function, meta.decorator variable.other, punctuation.decorator, punctuation.definition.decorator, meta.attribute, entity.other.attribute-name",
+			"foreground": "#5eb663"
+		},
+		{
+			"name": "Labels",
+			"scope": "entity.name.label",
+			"foreground": "#aaddaa"
+		},
+		{
+			"name": "Deprecated",
+			"scope": "invalid.deprecated",
+			"foreground": "#a1a1a1"
+		},
+		{
+			"name": "Invalid",
+			"scope": "invalid, invalid.illegal",
+			"foreground": "#ff5c59"
+		},
+		{
+			"name": "Markdown headings",
+			"scope": "markup.heading, entity.name.section",
+			"foreground": "#f5f5f5",
+			"font_style": "bold"
+		},
+		{
+			"name": "Markdown bold",
+			"scope": "markup.bold",
+			"foreground": "#f5f5f5",
+			"font_style": "bold"
+		},
+		{
+			"name": "Markdown italic",
+			"scope": "markup.italic",
+			"font_style": "italic"
+		},
+		{
+			"name": "Markdown links",
+			"scope": "markup.underline.link, string.other.link",
+			"foreground": "#ff8f79"
+		},
+		{
+			"name": "Markdown code",
+			"scope": "markup.inline.raw, markup.fenced_code",
+			"foreground": "#6ba4fd"
+		},
+		{
+			"name": "Markdown quotes",
+			"scope": "markup.quote",
+			"foreground": "#b4b4b4"
+		},
+		{
+			"name": "Diff added",
+			"scope": "markup.inserted, punctuation.definition.inserted",
+			"foreground": "#64bd65"
+		},
+		{
+			"name": "Diff removed",
+			"scope": "markup.deleted, punctuation.definition.deleted",
+			"foreground": "#ff5c59"
+		},
+		{
+			"name": "Diff changed",
+			"scope": "markup.changed",
+			"foreground": "#6eacff"
+		},
+		{
+			"name": "Diff headers",
+			"scope": "meta.diff.header, meta.diff.range",
+			"foreground": "#b4b4b4"
+		}
+	]
+}
