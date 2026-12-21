@@ -2,17 +2,18 @@
 
 Mid-century modernism for the working desk. A color scheme for [Sublime Text](https://www.sublimetext.com), [bat](https://github.com/sharkdp/bat) and [delta](https://github.com/dandavison/delta), in light and dark.
 
+<a href="https://knurl-theme.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/poster-dark.webp">
+    <img src="docs/screenshots/poster-light.webp" alt="Sublime Text in Knurl Poster">
+  </picture>
+</a>
+
 ## Sublime Text
 
 With [Package Control](https://packagecontrol.io), run **Package Control: Add Repository** with `https://github.com/knurl-theme/sublime`, then **Package Control: Install Package** and choose `sublime`. Package Control keeps it up to date.
 
-Then choose one for light and one for dark in **Settings**, and Sublime Text follows your system between them:
-
-```json
-"color_scheme": "auto",
-"light_color_scheme": "Knurl Poster Light.tmTheme",
-"dark_color_scheme": "Knurl Poster Dark.tmTheme",
-```
+Then run **UI: Select Color Scheme**, choose **Auto**, and pick a Knurl theme for light and one for dark. Sublime Text follows your system between them.
 
 ## bat
 
