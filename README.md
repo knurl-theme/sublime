@@ -2,12 +2,9 @@
 
 Mid-century modernism for the working desk. A color scheme for [Sublime Text](https://www.sublimetext.com), [bat](https://github.com/sharkdp/bat) and [delta](https://github.com/dandavison/delta), in light and dark.
 
-<a href="https://knurl-theme.github.io">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/poster-dark.webp">
-    <img src="docs/screenshots/poster-light.webp" alt="Sublime Text in Knurl Poster">
-  </picture>
-</a>
+[![Sublime Text in Knurl Poster, light and dark](https://knurl-theme.github.io/sublime/readme.webp)](https://knurl-theme.github.io/#sublime)
+
+[See all four themes](https://knurl-theme.github.io/#sublime)
 
 ## Sublime Text
 
